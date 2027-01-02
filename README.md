@@ -1,40 +1,51 @@
-# Hi, I'm Sanjeev Yadav 👋
+# Sanjeev Yadav — Senior Android Developer | iOS & Website Developer in Mumbai, India
 
-### Lead Android Developer · Website & App Developer
-📍 Mumbai, India (IST) · 🌐 [codebysanjeev.com](https://codebysanjeev.com)
+### Kotlin, Jetpack Compose, Kotlin Multiplatform, SwiftUI — websites & apps for startups and businesses
 
-I build **websites and mobile apps** for startups, businesses and creators — with 10+ years of professional experience across banking, insurance and Android TV / set-top box platforms used by millions of households in India.
+📍 Mumbai, India (IST) · 🌐 [codebysanjeev.com](https://codebysanjeev.com) · 📸 [Instagram @codebysanjeev](https://instagram.com/codebysanjeev) · 💼 [LinkedIn](https://www.linkedin.com/in/sanjeevyadav2/)
+
+I build **websites and mobile apps** for startups, businesses and creators — with 10+ years of professional experience across banking, insurance and Android TV / set-top box platforms used by millions of households in India. I work as **CodeBySanjeev**, helping founders and businesses launch fast, polished Android, iOS and web products.
 
 ---
 
-## 🚀 What I build
+## 🚀 Services — Android, iOS and website development
 
+- **Android app development** — native Kotlin with Jetpack Compose and XML, Material 3, Clean Architecture, MVVM/MVI, Hilt, Room, Retrofit
+- **Kotlin Multiplatform (KMP)** — shared Android & iOS code with Compose Multiplatform
+- **iOS app development** — native SwiftUI
 - **Business websites** — landing pages, company websites, e-commerce and booking sites
-- **Android apps** — native Kotlin with Jetpack Compose and XML
-- **iOS apps** — native SwiftUI
 - **Bug fixes & maintenance** — production support, releases and improvements
+
+## ⭐ Featured projects
+
+- **[SyncMate](https://github.com/sanjeevy29/syncmate)** — offline-first productivity and habit-tracking app for **Android & iOS**, built with **Kotlin Multiplatform, Compose Multiplatform, SQLDelight, Koin, Clean Architecture and Material 3**, with light/dark themes.
+- **[ComposeBank](https://github.com/sanjeevy29/composebank-android)** — modern **Android banking app** built with **Kotlin, Jetpack Compose, Material 3, Clean Architecture, MVVM and Hilt**.
 
 ## 📱 Published apps
 
-- **Cricket 2027: Scores & Auction** (Android, Kotlin) — [Google Play](https://play.google.com/store/apps/details?id=com.sanjeev.ipl2027)
-- **Cricket live scores** (iOS, SwiftUI) — [App Store](https://apps.apple.com/in/app/ipl-2027ipl-2027-live-scores/id6843626089)
+- [**Money Manager: Expense Tracker**](https://play.google.com/store/apps/details?id=com.dhis.mymoneymanager) — Kotlin, Jetpack Compose, Room, Hilt, MVVM
+- [**Satsang**](https://play.google.com/store/apps/details?id=com.satsang) — Kotlin, Jetpack Compose, Room
+- [**Ramayan**](https://play.google.com/store/apps/details?id=com.ramayan) — Kotlin, Jetpack Compose, Room
+- [**Money Manager iOS**](https://apps.apple.com/in/app/money-manager-expense-tracker/id6758918193) — SwiftUI, SwiftData, MVVM
 
-## 💼 Professional experience
+## 🛠 Tech stack
 
-- **Lead Android Developer** — Quest Global, client Reliance Jio: Android TV / set-top box system apps, TR-369 / TR-069 device management, vendor coordination
-- **Senior Android Developer** — Paramatrix Technologies, client ICICI Lombard: Java-to-Kotlin migration of a live insurance app
-- **Senior Android Developer** — Alpha FinSoft, client Saraswat Bank: digital banking app built from scratch
+**Android:** Kotlin · Jetpack Compose · Kotlin Multiplatform · Compose Multiplatform · Material 3 · Clean Architecture · MVVM/MVI · Coroutines & Flow · Hilt/Koin · Room · SQLDelight · Retrofit · Firebase
 
-## 🛠️ Tech I work with
+**iOS & Web:** Swift · SwiftUI · SwiftData · HTML · CSS · JavaScript · React
 
-Kotlin · Java · Jetpack Compose · Android TV / AOSP system apps · MVVM / MVP · Coroutines · RxJava · Room · Retrofit · Dagger · SwiftUI · WordPress · CI/CD · Play Store releases
+## 💼 Experience highlights
 
-## 📬 Work with me
+- **SBI Life** — Android Lead for SmartHub, an insurance app used by a large customer base
+- **Infosys Finacle** — fintech / banking solutions, Android development
+- **Android TV / set-top box platforms** — large-scale consumer devices
+- **CodeBySanjeev** — websites and apps for startups, businesses and creators
 
-- Website: [codebysanjeev.com](https://codebysanjeev.com)
-- Instagram: [@codebysanjeev](https://instagram.com/codebysanjeev)
-- LinkedIn: [Sanjeev Yadav](https://www.linkedin.com/in/sanjeevyadav2/)
-- Contra: [contra.com/codebysanjeev](https://contra.com/codebysanjeev)
-- Truelancer: [truelancer.com/freelancer/sanjeevyadav0](https://www.truelancer.com/freelancer/sanjeevyadav0)
+## 📫 Work with me
 
-*Clear price and timeline before starting. DM "PROJECT" on Instagram to begin.*
+Looking for an **Android developer, iOS developer or website developer in Mumbai, India** for your startup or business?
+
+- 🌐 Website: [codebysanjeev.com](https://codebysanjeev.com)
+- 📸 Instagram: [@codebysanjeev](https://instagram.com/codebysanjeev)
+- 💼 LinkedIn: [Sanjeev Yadav](https://www.linkedin.com/in/sanjeevyadav2/)
+- 🐙 GitHub: [@sanjeevy29](https://github.com/sanjeevy29)
